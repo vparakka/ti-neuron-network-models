@@ -1,0 +1,24 @@
+Warning: no DISPLAY environment variable.
+--No graphics will be displayed.
+NEURON: synapses_5ecbf9b163 is not a template
+ in template.hoc near line 144
+     synapses = new synapses_5ecbf9b163()
+                                        ^
+        xopen("template.hoc")
+      execute1("{xopen("te...")
+    load_file("template.hoc")
+Setting temperature to 34.000000 C
+Setting simulation time step to 0.025000 ms
+Traceback (most recent call last):
+  File "<working copy>/axons_planW_2026_11_20/yardstick_2026_11_21.py", line 236, in <module>
+    main(*sys.argv[1:])
+  File "<working copy>/axons_planW_2026_11_20/yardstick_2026_11_21.py", line 164, in main
+    cell, allsecs = build(h, cname, variant)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<working copy>/axons_planW_2026_11_20/yardstick_2026_11_21.py", line 93, in build
+    cell = load_template(h, d)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<working copy>/axons_planW_2026_11_20/yardstick_2026_11_21.py", line 50, in load_template
+    assert h.load_file(f) == 1, f
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: template.hoc

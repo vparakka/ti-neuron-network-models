@@ -1,0 +1,9 @@
+GPU (gpu_arbor_2026_11_23, fast=False, 5135 s) vs CPU, 10 s from the 2.09 nA burn-in, dt 0.005 ms
+f2 1020 E 0: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| n/a -> PASS   [CPU: ti40hz_20261121_154840/field_arbor_2.090000_0.json]
+f2 1020 E 0.5: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| n/a -> PASS   [CPU: ti40hz_20261121_154840/field_arbor_2.090000_0.5.json]
+f2 1020 E 1: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| n/a -> PASS   [CPU: ti40hz_20261121_154840/field_arbor_2.090000_1.json]
+f2 1020 E 2: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| n/a -> PASS   [CPU: ti40hz_20261121_154840/field_arbor_2.090000_2.json]
+f2 1020 E 5: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| n/a -> PASS   [CPU: ti40hz_20261121_154840/field_arbor_2.090000_5.json]
+f2 1000 E 2: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| 6.99e-12 -> PASS   [CPU: arbor_gpu_validate_20261123_161034/cpu_1000_2.json]
+f2 1000 E 5: spikes CPU 401 GPU 401, max |dt| 0 s, monitors equal True (ais/first/cut [np.int64(401), np.int64(401), np.int64(401)]), final state max |d| 1.4e-08 -> PASS   [CPU: arbor_gpu_validate_20261123_161034/cpu_1000_5.json]
+ALL PASS

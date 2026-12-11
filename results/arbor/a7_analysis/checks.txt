@@ -1,0 +1,25 @@
+PASS  C1 settings.json = settings stored in arbor1800.npz
+PASS  C2 conditions: 0 V/m + 26 fields x beat 0/20 Hz (f2 = 1000 + beat); 1800 s, dt 0.005 ms, 2.09 nA, f1 1000 Hz, parallel, 360,000,000 steps
+      53 simulations
+PASS  C3 manifest in settings.json = local MANIFEST.tsv; local package copies and their sources match all sha1s
+      12 files; mismatches: none
+PASS  C4 progress.json: all 360,000,000 steps, 1800 s, no spike-buffer overflow, spike range = npz
+      spikes 72137-72207; 28.7 GPU-h on NVIDIA H100 80GB HBM3; checkpoint written 2026-11-25 07:57:05
+PASS  C5 spike trains: length = n_spikes, strictly increasing, within (0, 1800] s, below the 200,001 cap
+      ISI 24.880-24.985 ms over all 53; largest distance from the 5-us step grid 6e-08 steps
+PASS  C6 final states finite
+      shape (53, 3176, 18)
+PASS  C7 no-axon reference npz: 1800 s, dt 0.005 ms, f1 1000 Hz, parallel, 2.12 nA; 0-V/m trains of beats 0 and 20 identical; counts in reference_noaxon_1800s.json = npz
+      sha1 2fc1b17a1826c7a0b143c0df4ee4b853bc78ece4
+PASS  C8 results/summary.tsv recomputed from arbor1800.npz and the no-axon npz: 54 rows x 24 columns equal
+      0 rows differ
+PASS  C9 first 10 s on the IU H100 = local CPU runs from the same burn-in state (7 conditions)
+      f2 1020 E 0: 401/401 spikes, max |dt| 0 s; f2 1020 E 0.5: 401/401 spikes, max |dt| 0 s; f2 1020 E 1: 401/401 spikes, max |dt| 0 s; f2 1020 E 2: 401/401 spikes, max |dt| 0 s; f2 1020 E 5: 401/401 spikes, max |dt| 0 s; f2 1000 E 2: 401/401 spikes, max |dt| 0 s; f2 1000 E 5: 401/401 spikes, max |dt| 0 s
+PASS  C10 monitors: AIS end, first node, cut end and all 103 terminals count every somatic spike; any difference is a spike in flight at 1800 s
+      1 simulation(s) with a difference
+      beat 20 Hz, 1 V/m: soma 72206; AIS end +1, first node +1, cut end +0, terminals +0..+0; last somatic spike 24.895 ms before 1800 s (last 49 ISIs 24.920-24.935 ms) -> a spike in flight at 1800 s
+PASS  C11 one-to-one spike matching for the lag: largest change of lag between consecutive spikes far below one ISI
+      max 0.0800 ms (ISI ~24.9 ms)
+PASS  C12 lag bookkeeping: matched spikes = min(N_E, N_0) and all lie within 1800 s
+PASS  C13 rate change from the fit = rate change from the mean ISI over 60-1800 s (end-point estimator) within 5%
+      largest difference 2.28% (beat 20 Hz, 0.1 V/m, no axon (2.12 nA))

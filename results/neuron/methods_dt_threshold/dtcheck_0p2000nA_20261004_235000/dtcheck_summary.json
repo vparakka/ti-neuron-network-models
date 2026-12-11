@@ -1,0 +1,188 @@
+{
+ "i_inject": 0.2,
+ "rel_floor": 0.1,
+ "dt_ref": 0.00025,
+ "n_points": 28,
+ "description": [
+  "Green ring and dt label: the dt passes the high-field dt test (field-on dt check, dtcheck_2026_10_02): spike counts in 1 s of TI at 323.1\u2013800 V/m (no current)",
+  "and 2\u2013375.8 V/m (0.2 nA, after a burn-in at that dt) against a 0.25 \u00b5s reference: all 28 points within max(onset-shift spread, 1 spike, 10% of the count)."
+ ],
+ "complete": true,
+ "started": "2026-10-04T23:50:02",
+ "finished": "2026-10-05T03:22:54",
+ "code_sha1": {
+  "cell_2026_10_02.py": "17f1c2f36092ea2ca265dd950e2b2684ea9f762e",
+  "channels_2026_10_02.py": "80e2b38e48077fe9cef81858575140bd7e24a4cd",
+  "conductances_2026_10_02.py": "27b13892b02cb16235d628c24b8dbfc91fdbf45b",
+  "morphology_2026_10_02.py": "4310a6696bc716bdc0de107a65f2909c8da1eaf9",
+  "simulator_2026_10_02.py": "b29600d882024f62c75e0a036e54fdd0200a0469",
+  "burnin_2026_10_02.py": "d301685471cf1f7f8d65b75541110e73539ad3b0",
+  "dtcheck_2026_10_02.py": "187ae07244bb40a1558b81734ba624a5776349d7",
+  "stimulation.py": "c8548917965aca4b7f5704ea72147a154d71c2dd",
+  "analysis.py": "c68e4267694270bf14a715af63eea218648e66a1"
+ },
+ "results": [
+  {
+   "dt": 0.0005,
+   "status": "fail",
+   "n_ok": 27,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.19, dev_late 0.784",
+   "elapsed_s": 1285.2
+  },
+  {
+   "dt": 0.00075,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.171, dev_late 0.698",
+   "elapsed_s": 782.8
+  },
+  {
+   "dt": 0.001,
+   "status": "fail",
+   "n_ok": 27,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.166, dev_late 0.612",
+   "elapsed_s": 788.0
+  },
+  {
+   "dt": 0.0015,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.117, dev_late 0.486",
+   "elapsed_s": 771.4
+  },
+  {
+   "dt": 0.002,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.126, dev_late 0.364",
+   "elapsed_s": 773.0
+  },
+  {
+   "dt": 0.0025,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.106, dev_late 0.315",
+   "elapsed_s": 755.7
+  },
+  {
+   "dt": 0.003,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.0546, dev_late 0.179",
+   "elapsed_s": 623.6
+  },
+  {
+   "dt": 0.004,
+   "status": "fail",
+   "n_ok": 27,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.049, dev_late 0.126",
+   "elapsed_s": 613.0
+  },
+  {
+   "dt": 0.005,
+   "status": "pass",
+   "n_ok": 28,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 40.0 s, 2.20 Hz, cycle 1, dev_cycle 0.119, dev_late 0.0969",
+   "elapsed_s": 615.3
+  },
+  {
+   "dt": 0.0075,
+   "status": "fail",
+   "n_ok": 27,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 35.0 s, 2.00 Hz, cycle 1, dev_cycle 0.23, dev_late 0.627",
+   "elapsed_s": 612.9
+  },
+  {
+   "dt": 0.01,
+   "status": "fail",
+   "n_ok": 25,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 35.0 s, 2.00 Hz, cycle 1, dev_cycle 0.167, dev_late 0.472",
+   "elapsed_s": 587.2
+  },
+  {
+   "dt": 0.015,
+   "status": "fail",
+   "n_ok": 22,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 35.0 s, 2.00 Hz, cycle 1, dev_cycle 0.165, dev_late 0.188",
+   "elapsed_s": 567.2
+  },
+  {
+   "dt": 0.02,
+   "status": "fail",
+   "n_ok": 22,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 35.0 s, 2.00 Hz, cycle 3, dev_cycle 0.145, dev_late 0.101",
+   "elapsed_s": 563.4
+  },
+  {
+   "dt": 0.03,
+   "status": "fail",
+   "n_ok": 21,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 35.0 s, 2.00 Hz, cycle 1, dev_cycle 0.0215, dev_late 0.0687",
+   "elapsed_s": 564.1
+  },
+  {
+   "dt": 0.04,
+   "status": "fail",
+   "n_ok": 18,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 30.0 s, 2.20 Hz, cycle 1, dev_cycle 0.141, dev_late 0.503",
+   "elapsed_s": 566.4
+  },
+  {
+   "dt": 0.05,
+   "status": "fail",
+   "n_ok": 19,
+   "n_points": 28,
+   "source": "run 2026-10-04",
+   "burn_in": "settled after 30.0 s, 2.20 Hz, cycle 1, dev_cycle 0.0942, dev_late 0.397",
+   "elapsed_s": 566.4
+  },
+  {
+   "dt": 0.075,
+   "status": "no burn-in",
+   "n_ok": 0,
+   "n_points": 0,
+   "source": "run 2026-10-04",
+   "burn_in": "burn-in at 0.2 nA, dt = 0.075 ms: still firing (2.0 Hz) but not repeating at 120.0 s",
+   "elapsed_s": 0.0
+  },
+  {
+   "dt": 0.1,
+   "status": "no burn-in",
+   "n_ok": 0,
+   "n_points": 0,
+   "source": "run 2026-10-04",
+   "burn_in": "burn-in at 0.2 nA, dt = 0.1 ms: still firing (2.0 Hz) but not repeating at 120.0 s",
+   "elapsed_s": 0.0
+  }
+ ]
+}

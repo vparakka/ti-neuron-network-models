@@ -1,0 +1,23 @@
+{
+ "celsius": 36.0,
+ "fs": {
+  "n_orig": 24001,
+  "n_port": 24001,
+  "identical": true,
+  "max_abs_diff_mV": 0.0,
+  "lfp_range_mV": [
+   -77.20455723466358,
+   -51.7627770563208
+  ]
+ },
+ "rs": {
+  "n_orig": 24001,
+  "n_port": 24001,
+  "identical": true,
+  "max_abs_diff_mV": 0.0,
+  "lfp_range_mV": [
+   -78.33498793852232,
+   -5.480348881389108
+  ]
+ }
+}

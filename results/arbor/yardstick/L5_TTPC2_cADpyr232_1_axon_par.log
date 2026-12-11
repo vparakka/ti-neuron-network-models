@@ -1,0 +1,33 @@
+Warning: no DISPLAY environment variable.
+--No graphics will be displayed.
+*------------------Loading Blue Brain cell L5_TTPC2_cADpyr232_1.---------*
+	1 
+	1 
+	1 
+	1 
+	1 
+	1 
+	1 
+	1 
+*------------------Loaded Blue Brain cell: L5_TTPC2_cADpyr232_1.---------*
+Temperature = 36 degree Celcius.
+Applying 90 degree x-rotation.
+Coordinates obtained.
+Created List of SectionRefs for 417 sections. Total number of compartments is 2089.
+Assigned branch orders using traverse_tree (assign_order) in order_xtra.
+Assigned section types to each section in type_xtra.
+Got main axon (2).
+Created IClamp with amp 0.00 nA, duration 0.00 ms, delay 0 ms.
+**End of cell_chooser().
+
+Myelinating axon: Replacing 203 Axonal sections w/ 670 Myelin, 670 Node, 45 Unmyelin sections
+Adding myelin before the 1st bifurcation
+Scaled diameter of myelin sections using variable g-ratio.
+E 800.0 V/m: {'n_settle': 0, 'n_window': 86, 'n_total': 97, 'first_spike_ms': 300.81499999986266}
+E 10.0 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 82.9 V/m: {'n_settle': 0, 'n_window': 20, 'n_total': 23, 'first_spike_ms': 301.4599999998621}
+E 28.8 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 45.3 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 61.3 V/m: {'n_settle': 0, 'n_window': 4, 'n_total': 5, 'first_spike_ms': 301.68999999986187}
+E 52.7 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+THRESHOLD L5_TTPC2_cADpyr232_1 axon par 61.3

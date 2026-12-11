@@ -1,0 +1,16 @@
+burn none 2.12
+burn arbor 2.03
+burn arbor 2.06
+burn arbor 2.07
+burn arbor 2.08
+burn arbor 2.09
+burn arbor 2.12
+burn arbor 2.15
+burn arbor 2.18
+burn arbor 2.21
+burn arbor 2.24
+burn arbor 2.27
+burn arbor 2.30
+burn arbor 2.31
+burn arbor 2.32
+burn arbor 2.33

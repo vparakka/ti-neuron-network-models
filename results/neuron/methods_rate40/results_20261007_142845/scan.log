@@ -1,0 +1,61 @@
+[14:28:45] dt = 0.005 ms, no field, criterion: settled and whole-cycle rate over last 5 s >= 40.0 Hz
+[14:30:47] 0.400000 nA  settled   rate  14.463 Hz (count  14.40) p 5 t_burn 40.0 s  pass False  wall 121 s
+[14:30:49] 0.600000 nA  settled   rate  19.497 Hz (count  19.60) p 8 t_burn 40.0 s  pass False  wall 124 s
+[14:30:50] 0.800000 nA  settled   rate  23.241 Hz (count  23.20) p 2 t_burn 40.0 s  pass False  wall 124 s
+[14:30:50] 1.000000 nA  settled   rate  26.385 Hz (count  26.40) p 1 t_burn 40.0 s  pass False  wall 120 s
+[14:30:50] 1.200000 nA  settled   rate  29.182 Hz (count  29.20) p 7 t_burn 40.0 s  pass False  wall 114 s
+[14:30:50] 1.400000 nA  settled   rate  31.757 Hz (count  31.80) p 6 t_burn 40.0 s  pass False  wall 125 s
+[14:30:50] 1.600000 nA  settled   rate  34.183 Hz (count  34.20) p 5 t_burn 40.0 s  pass False  wall 118 s
+[14:30:50] 1.800000 nA  settled   rate  36.509 Hz (count  36.40) p 1 t_burn 40.0 s  pass False  wall 123 s
+[14:30:50] 2.000000 nA  settled   rate  38.768 Hz (count  38.80) p 1 t_burn 40.0 s  pass False  wall 124 s
+[14:30:50] 2.500000 nA  settled   rate  44.277 Hz (count  44.20) p 1 t_burn 40.0 s  pass True  wall 122 s
+[14:30:50] 3.000000 nA  settled   rate  49.797 Hz (count  49.80) p 7 t_burn 40.0 s  pass True  wall 123 s
+[14:32:41] 2.041667 nA  settled   rate  39.232 Hz (count  39.20) p 5 t_burn 40.0 s  pass False  wall 111 s
+[14:32:45] 2.083333 nA  settled   rate  39.696 Hz (count  39.60) p 3 t_burn 40.0 s  pass False  wall 115 s
+[14:32:45] 2.125000 nA  settled   rate  40.157 Hz (count  40.20) p 7 t_burn 40.0 s  pass True  wall 103 s
+[14:32:45] 2.166667 nA  settled   rate  40.618 Hz (count  40.60) p 1 t_burn 40.0 s  pass True  wall 110 s
+[14:32:46] 2.208333 nA  settled   rate  41.077 Hz (count  41.20) p 1 t_burn 40.0 s  pass True  wall 115 s
+[14:32:46] 2.250000 nA  settled   rate  41.535 Hz (count  41.40) p 6 t_burn 40.0 s  pass True  wall 115 s
+[14:32:46] 2.291667 nA  settled   rate  41.993 Hz (count  42.00) p 3 t_burn 40.0 s  pass True  wall 111 s
+[14:32:46] 2.333333 nA  settled   rate  42.450 Hz (count  42.40) p 8 t_burn 40.0 s  pass True  wall 114 s
+[14:32:46] 2.375000 nA  settled   rate  42.907 Hz (count  42.80) p 5 t_burn 40.0 s  pass True  wall 111 s
+[14:32:46] 2.416667 nA  settled   rate  43.364 Hz (count  43.40) p 7 t_burn 40.0 s  pass True  wall 115 s
+[14:32:46] 2.458333 nA  settled   rate  43.820 Hz (count  43.80) p 8 t_burn 40.0 s  pass True  wall 116 s
+[14:32:46] bracket (2.083333, 2.125000] nA
+[14:34:39] 2.086805 nA  settled   rate  39.734 Hz (count  39.80) p 2 t_burn 40.0 s  pass False  wall 113 s
+[14:34:39] 2.090278 nA  settled   rate  39.773 Hz (count  39.80) p 5 t_burn 40.0 s  pass False  wall 105 s
+[14:34:40] 2.093750 nA  settled   rate  39.811 Hz (count  39.80) p 4 t_burn 40.0 s  pass False  wall 114 s
+[14:34:40] 2.097222 nA  settled   rate  39.850 Hz (count  40.00) p 8 t_burn 40.0 s  pass False  wall 112 s
+[14:34:42] 2.100694 nA  settled   rate  39.888 Hz (count  39.80) p 1 t_burn 40.0 s  pass False  wall 116 s
+[14:34:42] 2.104166 nA  settled   rate  39.926 Hz (count  40.00) p 5 t_burn 40.0 s  pass False  wall 117 s
+[14:34:42] 2.107639 nA  settled   rate  39.965 Hz (count  40.00) p 5 t_burn 40.0 s  pass False  wall 116 s
+[14:34:42] 2.111111 nA  settled   rate  40.003 Hz (count  40.00) p 7 t_burn 40.0 s  pass True  wall 116 s
+[14:34:42] 2.114583 nA  settled   rate  40.042 Hz (count  40.00) p 4 t_burn 40.0 s  pass True  wall 115 s
+[14:34:42] 2.118056 nA  settled   rate  40.080 Hz (count  40.20) p 1 t_burn 40.0 s  pass True  wall 114 s
+[14:34:42] 2.121528 nA  settled   rate  40.119 Hz (count  40.00) p 5 t_burn 40.0 s  pass True  wall 108 s
+[14:34:42] bracket (2.107639, 2.111111] nA
+[14:36:40] 2.107928 nA  settled   rate  39.968 Hz (count  39.80) p 1 t_burn 40.0 s  pass False  wall 117 s
+[14:36:40] 2.108218 nA  settled   rate  39.971 Hz (count  39.80) p 7 t_burn 40.0 s  pass False  wall 115 s
+[14:36:40] 2.108507 nA  settled   rate  39.975 Hz (count  40.00) p 6 t_burn 40.0 s  pass False  wall 114 s
+[14:36:40] 2.108796 nA  settled   rate  39.978 Hz (count  40.00) p 5 t_burn 40.0 s  pass False  wall 112 s
+[14:36:40] 2.109086 nA  settled   rate  39.981 Hz (count  40.00) p 8 t_burn 40.0 s  pass False  wall 112 s
+[14:36:40] 2.109375 nA  settled   rate  39.984 Hz (count  40.00) p 1 t_burn 40.0 s  pass False  wall 111 s
+[14:36:40] 2.109664 nA  settled   rate  39.987 Hz (count  40.00) p 7 t_burn 40.0 s  pass False  wall 117 s
+[14:36:40] 2.109954 nA  settled   rate  39.991 Hz (count  40.00) p 6 t_burn 40.0 s  pass False  wall 117 s
+[14:36:40] 2.110243 nA  settled   rate  39.994 Hz (count  40.00) p 4 t_burn 40.0 s  pass False  wall 110 s
+[14:36:40] 2.110532 nA  settled   rate  39.997 Hz (count  40.00) p 8 t_burn 40.0 s  pass False  wall 107 s
+[14:36:40] 2.110822 nA  settled   rate  40.000 Hz (count  40.00) p 1 t_burn 40.0 s  pass True  wall 109 s
+[14:36:40] bracket (2.110532, 2.110822] nA
+[14:38:34] 2.110556 nA  settled   rate  39.997 Hz (count  40.00) p 3 t_burn 40.0 s  pass False  wall 114 s
+[14:38:38] 2.110580 nA  settled   rate  39.997 Hz (count  40.00) p 3 t_burn 40.0 s  pass False  wall 118 s
+[14:38:38] 2.110604 nA  settled   rate  39.998 Hz (count  40.00) p 7 t_burn 40.0 s  pass False  wall 110 s
+[14:38:38] 2.110629 nA  settled   rate  39.998 Hz (count  40.00) p 4 t_burn 40.0 s  pass False  wall 113 s
+[14:38:38] 2.110653 nA  settled   rate  39.998 Hz (count  40.00) p 5 t_burn 40.0 s  pass False  wall 100 s
+[14:38:38] 2.110677 nA  settled   rate  39.999 Hz (count  40.00) p 6 t_burn 40.0 s  pass False  wall 116 s
+[14:38:38] 2.110701 nA  settled   rate  39.999 Hz (count  40.00) p 7 t_burn 40.0 s  pass False  wall 106 s
+[14:38:38] 2.110725 nA  settled   rate  39.999 Hz (count  40.00) p 1 t_burn 40.0 s  pass False  wall 111 s
+[14:38:38] 2.110750 nA  settled   rate  39.999 Hz (count  40.00) p 1 t_burn 40.0 s  pass False  wall 113 s
+[14:38:38] 2.110774 nA  settled   rate  40.000 Hz (count  40.00) p 1 t_burn 40.0 s  pass False  wall 117 s
+[14:38:38] 2.110798 nA  settled   rate  40.000 Hz (count  40.00) p 1 t_burn 40.0 s  pass False  wall 113 s
+[14:38:38] bracket (2.110798, 2.110822] nA
+[14:38:38] RESULT: lowest passing 2.110822 nA (rate 40.000 Hz), highest failing below it 2.110798 nA (rate 40.000 Hz)

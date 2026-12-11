@@ -1,0 +1,31 @@
+# Made by network/setup_network.sh (tifield.mod is this repository's own mechanism)
+network/mod/*
+!network/mod/tifield.mod
+network/vc2010_templates.hoc
+network/data/spec_FS.npz
+network/data/spec_LTS.npz
+network/data/spec_NET.npz
+network/data/spec_RS.npz
+
+# Made by arbor/setup_arbor.sh, and the NEURON references of arbor/run_refs.sh (docs/PROTOCOLS.md)
+arbor/nrn_mod/
+arbor/nrn_cells/
+arbor/data/builds/
+arbor/data/specs/
+arbor/data/refs/
+
+# Downloaded by the scripts in third_party/ (THIRD_PARTY.md)
+third_party/modeldb_141273/
+third_party/modeldb_241165/
+third_party/bbp_portal_2015/
+third_party/wang2022/nrn.zip
+third_party/wang2022/nrn/
+
+# Simulation and analysis outputs
+runs/
+
+# Python and NEURON build products
+__pycache__/
+*.pyc
+x86_64/
+arm64/

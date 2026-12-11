@@ -1,0 +1,20 @@
+# file in the assembled package	repository file (hpc/make_package.py copies it)
+model/analysis.py	neuron/analysis.py
+model/analysis_duration.py	neuron/analysis_duration.py
+model/burnin.py	neuron/burnin.py
+model/cell.py	neuron/cell.py
+model/channels.py	neuron/channels.py
+model/checks_gpu.py	neuron/checks_gpu.py
+model/conductances.py	neuron/conductances.py
+model/control.py	neuron/control.py
+model/dtcheck.py	neuron/dtcheck.py
+model/main.py	neuron/main.py
+model/main_gpu.py	neuron/main_gpu.py
+model/morphology.py	neuron/morphology.py
+model/plotting.py	neuron/plotting.py
+model/run_grid.py	neuron/run_grid.py
+model/run_grid_gpu.py	neuron/run_grid_gpu.py
+model/simulator.py	neuron/simulator.py
+model/simulator_gpu.py	neuron/simulator_gpu.py
+model/stimulation.py	neuron/stimulation.py
+model/validate.py	neuron/validate.py

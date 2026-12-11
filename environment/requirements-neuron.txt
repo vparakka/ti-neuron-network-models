@@ -1,0 +1,5 @@
+# NEURON environment: NEURON 8.2.7 from pip plus the CPU packages (Python 3.12). nrnivmodl (run by the setup
+# scripts) also needs a C compiler and make.
+-r requirements-cpu.txt
+NEURON==8.2.7
+find_libpython==0.5.1

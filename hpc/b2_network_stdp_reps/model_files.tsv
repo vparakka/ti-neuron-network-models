@@ -1,0 +1,22 @@
+# file in the assembled package	repository file (hpc/make_package.py copies it)
+model/analysis.py	neuron/analysis.py
+model/analysis_duration.py	neuron/analysis_duration.py
+model/net_dtcheck.py	network/net_dtcheck.py
+model/net_extend.py	network/net_extend.py
+model/net_extend_nostdp.py	network/net_extend_nostdp.py
+model/net_resume.py	network/net_resume.py
+model/net_resume_nostdp.py	network/net_resume_nostdp.py
+model/net_run.py	network/net_run.py
+model/net_run_nostdp.py	network/net_run_nostdp.py
+model/plotting.py	neuron/plotting.py
+model/plotting_net.py	network/plotting_net.py
+model/plotting_net_stdp.py	network/plotting_net_stdp.py
+model/points_A_proposed.json	network/data/points_A_proposed.json
+model/reference.npz	network/data/reference.npz
+model/refs/selftest_nrn_dt0.005_2026_10_27.npz	network/data/refs/selftest_nrn_dt0.005_2026_10_27.npz
+model/spec_NET.npz	network/data/spec_NET.npz
+model/vc2010_gpu.py	network/vc2010_gpu.py
+model/vc2010_gpu_burnin.py	network/vc2010_gpu_burnin.py
+model/vc2010_gpu_burnin_stdp.py	network/vc2010_gpu_burnin_stdp.py
+model/vc2010_gpu_noise.py	network/vc2010_gpu_noise.py
+model/vc2010_gpu_noise_stdp.py	network/vc2010_gpu_noise_stdp.py

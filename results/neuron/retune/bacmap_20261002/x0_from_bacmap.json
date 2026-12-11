@@ -1,0 +1,36 @@
+{
+ "x": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.6931471805599453,
+  3.4011973816621555,
+  1.3862943611198906,
+  2.0794415416798357,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "source": "hay_retune_2026_10_02/bacmap_20261002/bacmap.json, best combination (fewest failed BAC gates, then smallest worst z)",
+ "apical_factors": {
+  "NaTa_t": 0.5,
+  "SKv3_1": 30,
+  "Ca_LVAst": 8,
+  "Ca_HVA": 4,
+  "SK_E2": 1
+ },
+ "n_fail": 3,
+ "fails": [
+  "ca_spike_width",
+  "bac_mean_isi",
+  "ap_peak"
+ ]
+}

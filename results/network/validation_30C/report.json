@@ -1,0 +1,22 @@
+{
+ "fs": {
+  "n_orig": 24001,
+  "n_port": 24001,
+  "identical": true,
+  "max_abs_diff_mV": 0.0,
+  "lfp_range_mV": [
+   -76.49437477780599,
+   -49.19722451587658
+  ]
+ },
+ "rs": {
+  "n_orig": 24001,
+  "n_port": 24001,
+  "identical": true,
+  "max_abs_diff_mV": 0.0,
+  "lfp_range_mV": [
+   -78.29874732641522,
+   -4.6313150431875965
+  ]
+ }
+}

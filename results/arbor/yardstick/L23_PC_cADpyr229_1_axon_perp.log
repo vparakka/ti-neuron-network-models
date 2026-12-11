@@ -1,0 +1,31 @@
+Warning: no DISPLAY environment variable.
+--No graphics will be displayed.
+*------------------Loading Blue Brain cell L23_PC_cADpyr229_1.---------*
+	1 
+	1 
+	1 
+	1 
+	1 
+*------------------Loaded Blue Brain cell: L23_PC_cADpyr229_1.---------*
+Temperature = 36 degree Celcius.
+Applying 90 degree x-rotation.
+Coordinates obtained.
+Created List of SectionRefs for 211 sections. Total number of compartments is 1131.
+Assigned branch orders using traverse_tree (assign_order) in order_xtra.
+Assigned section types to each section in type_xtra.
+Got main axon (2).
+Created IClamp with amp 0.00 nA, duration 0.00 ms, delay 0 ms.
+**End of cell_chooser().
+
+Myelinating axon: Replacing 120 Axonal sections w/ 471 Myelin, 471 Node, 24 Unmyelin sections
+No myelin before 1st bifurcation
+Scaled diameter of myelin sections using variable g-ratio.
+E 800.0 V/m: {'n_settle': 0, 'n_window': 20, 'n_total': 29, 'first_spike_ms': 300.95999999986253}
+E 10.0 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 82.9 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 238.8 V/m: {'n_settle': 0, 'n_window': 18, 'n_total': 21, 'first_spike_ms': 301.16499999986235}
+E 130.5 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 1, 'first_spike_ms': 302.4549999998612}
+E 176.5 V/m: {'n_settle': 0, 'n_window': 3, 'n_total': 4, 'first_spike_ms': 301.25499999986226}
+E 151.8 V/m: {'n_settle': 0, 'n_window': 2, 'n_total': 3, 'first_spike_ms': 301.4049999998621}
+E 112.2 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+THRESHOLD L23_PC_cADpyr229_1 axon perp 151.8

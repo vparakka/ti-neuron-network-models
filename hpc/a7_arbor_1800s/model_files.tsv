@@ -1,0 +1,14 @@
+# file in the assembled package	repository file (hpc/make_package.py copies it)
+gpu_arbor.py	arbor/gpu_arbor.py
+model/burn_arbor_2.090000.json	results/arbor/ti40hz/burn_arbor_2.090000.json
+model/cell.py	neuron/cell.py
+model/channels.py	neuron/channels.py
+model/conductances.py	neuron/conductances.py
+model/morphology.py	neuron/morphology.py
+model/reference_noaxon_1800s.json	results/neuron/ti1800/reference_noaxon_1800s.json
+model/simulator.py	neuron/simulator.py
+model/simulator_gpu.py	neuron/simulator_gpu.py
+model/spec_TIAX_corrected.npz	arbor/data/specs/spec_TIAX_corrected.npz
+model/state_arbor_2.090000.npz	results/arbor/ti40hz/state_arbor_2.090000.npz
+model/stimulation.py	neuron/stimulation.py
+model/ti_arbor.py	arbor/ti_arbor.py

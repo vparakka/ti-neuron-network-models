@@ -1,0 +1,15 @@
+Warning: no DISPLAY environment variable.
+--No graphics will be displayed.
+Setting temperature to 34.000000 C
+Setting simulation time step to 0.025000 ms
+	1 
+	1 
+	1 
+E 800.0 V/m: {'n_settle': 0, 'n_window': 6, 'n_total': 9, 'first_spike_ms': 301.06499999986244}
+E 10.0 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 82.9 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 238.8 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 437.1 V/m: {'n_settle': 0, 'n_window': 3, 'n_total': 4, 'first_spike_ms': 345.509999999822}
+E 323.1 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+E 375.8 V/m: {'n_settle': 0, 'n_window': 0, 'n_total': 0, 'first_spike_ms': None}
+THRESHOLD L5_TTPC2_cADpyr232_1 stub par 437.1

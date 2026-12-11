@@ -1,0 +1,15 @@
+# CPU environment (Numba): the versions the paper's runs used (Python 3.12).
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.60.1
+kiwisolver==1.4.9
+llvmlite==0.45.1
+matplotlib==3.9.4
+numba==0.62.1
+numpy==2.1.3
+packaging==25.0
+pillow==11.3.0
+pyparsing==3.2.5
+python-dateutil==2.9.0.post0
+scipy==1.16.2
+six==1.17.0
