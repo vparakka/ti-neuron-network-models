@@ -18,7 +18,7 @@ Code and data files (171):
 | edits: working-copy folders, interpreters and machine-specific paths replaced by repository paths or environment variables; each edit was applied an exact, checked number of times | 83 |
 | review comments removed (dated notes with a reviewer's initials, and lists of potential issues from code reviews); the Python syntax tree was checked to be unchanged | 7 |
 
-Results files (273): 213 are byte-identical to the paper's outputs. In the other 60, absolute paths that the scripts
+Results files (278): 218 are byte-identical to the paper's outputs. In the other 60, absolute paths that the scripts
 recorded (folders of the authors' workstation, cluster and temporary folders, and a user name) were replaced by the
 placeholders `<working copy>`, `<cluster scratch>`, `<cluster home>`, `<temp>` and `<user>`; no number changed, and
 every JSON file still parses.
@@ -40,7 +40,7 @@ the paper's A6 folder).
   `arbor/gpu_arbor.py` and `arbor/vc2010_gpu_axon.py` add `neuron/` or `network/` to `sys.path` when that folder
   exists; in a cluster package, where all model files share one folder, nothing changes.
 - **Temperature of the network.** `network/vc2010_net.py` reads it from `VC2010_CELSIUS` (default 36 °C, the
-  temperature of the paper's network runs; 30 °C is that of the original model and of the replication, figure S3).
+  temperature of the paper's network runs; 30 °C is that of the original model and of the replication, figure S2).
   Before 2026-10-15 the working copy had 30 °C in the code.
 - **`arbor/check_gpu_axon.py`.** Without `spec_NETAX.npz` (the network with axons, which no protocol of the paper uses)
   the SK time constant falls back to 1.0 ms, the value in that spec and the default of `SK_E2.mod`.

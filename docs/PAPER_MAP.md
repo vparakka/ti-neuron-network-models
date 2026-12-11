@@ -2,7 +2,7 @@
 
 Each figure of the paper, the protocol behind it ([PROTOCOLS.md](PROTOCOLS.md)), the code that produced its data or
 drew it, and the paper's processed outputs in `results/`. Figure numbers are those of the manuscript draft of
-December 2026.
+11 December 2026 (supplementary figures S1–S4).
 
 ## Main figures
 
@@ -22,16 +22,18 @@ December 2026.
 
 | Figure | Code | Paper's outputs |
 |---|---|---|
-| S1 Gated features before and after retuning, at four time steps | not included: the authors' drawing script was not found. The retuning is reproducible with `neuron/tune.py` | `results/neuron/retune/` |
-| S2 Time step | neuron: `experiments/methods_dt_threshold/chain.sh` and `chain_dtcheck0p2.sh`; network: `network/net_dtcheck_all.py` and `network/plot_dtcheck_lenient.py` | `results/neuron/methods_dt_threshold/`, `results/network/dtcheck_A_20261016_174218/` |
-| S3 Replication of Vierling-Claassen et al. 2010 at 30 °C | `network/batch.py`, `cellprops.py` and `vc2010_analysis.py` with `VC2010_CELSIUS=30` (its figures 3 and 6, FS drive) | `results/network/figures_30C_20261013_233453/`, `validation_30C/` |
+| S1 Time-step checks: (a) single neuron; (b) protocol A for the isolated network cells and the network | (a) `experiments/methods_dt_threshold/chain.sh` and `chain_dtcheck0p2.sh`; (b) `network/net_dtcheck_all.py` and `network/plot_dtcheck_lenient.py` | (a) `results/neuron/methods_dt_threshold/`; (b) `results/network/dtcheck_A_20261016_174218/` |
+| S2 Replication of Vierling-Claassen et al. 2010 at 30 °C | `network/batch.py`, `cellprops.py` and `vc2010_analysis.py` with `VC2010_CELSIUS=30` (its figures 3 and 6, FS drive) | `results/network/figures_30C_20261013_233453/`, `validation_30C/` |
+| S3 Network without STDP: rate and phase locking against field | `analysis/analyze_tinet60.py` (`fig_A_rate_plv_vs_field`) | `results/network/b1_analysis/` |
 | S4 FS and RS currents of the network with STDP | `network/plot_fs_calib.py` (command in [PROTOCOLS.md](PROTOCOLS.md)); `analysis/analyze_tinet_stdp.py` (`fig_C_step8_levels`) | `results/network/fs_calib_20261027_143443/`, `b2_analysis/` |
-| S5 Network without STDP: rate and phase locking against field | `analysis/analyze_tinet60.py` (`fig_A_rate_plv_vs_field`) | `results/network/b1_analysis/` |
+
+The retuning of the neuron has no figure; its outputs are listed under "Numbers in the text".
 
 ## Numbers in the text
 
 | Topic | Code | Paper's outputs |
 |---|---|---|
+| Retuning (section 2.3): 11 gated features fail with Hay's values; after retuning the worst gated feature lies 2.63–2.65 SD from the mean at 0.0025–0.02 ms, and the reference current is 0.38 nA | `neuron/tune.py`, `neuron/validate.py` (commands in [PROTOCOLS.md](PROTOCOLS.md)) | `results/neuron/retune/`; the validation logs in `results/neuron/retune/validation/` |
 | Thresholds, rates and phase locking of A1 and A2 | `analysis/numbers_paper1.py` | `results/neuron/a1_a2_60s/numbers_paper1_2026_10_08.json` |
 | Mechanism (A5) | `analysis/numbers_paper2.py`, `numbers_paper2_addendum.py` | `results/neuron/a5_mechanism/` |
 | 40-Hz current of the neuron | `experiments/methods_rate40/` | `results/neuron/methods_rate40/` |

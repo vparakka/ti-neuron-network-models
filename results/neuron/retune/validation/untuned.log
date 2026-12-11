@@ -1,0 +1,54 @@
+--- dt 0.01: Hay values untuned (tuned={})
+  Reference current (>= 29 spikes in 2 s): 0.6143 nA (29 spikes)
+  feature                         low (78%)                 ref (100%)                high (190%)
+  freq         *         12 vs 9±0.88 z 3.4      14.5 vs 14.5±0.56 z 0.0        20 vs 22.5±2.22 z 1.1
+  AI               0.04266 vs 0.0036±0.0091 z 4.3   0.03636 vs 0.0023±0.0056 z 6.1   0.02637 vs 0.0046±0.0026 z 8.4
+  ISI_CV            0.2872 vs 0.1204±0.0321 z 5.2    0.3009 vs 0.1083±0.0368 z 5.2     0.287 vs 0.0954±0.014 z13.7
+  burst_ISI           8.71 vs 57.75±33.5 z 1.5      7.84 vs 6.625±8.65 z 0.1      6.61 vs 5.38±0.83 z 1.5
+  latency             8.37 vs 43.25±7.32 z 4.8      5.82 vs 19.13±7.31 z 1.8       2.41 vs 7.25±1 z 4.8
+  AP_peak      *     33.33 vs 26.23±4.97 z 1.4     33.08 vs 16.52±6.11 z 2.7     32.24 vs 16.44±6.93 z 2.3
+  fast_AHP     *    -71.59 vs -51.95±5.82 z 3.4    -71.32 vs -54.19±5.57 z 3.1    -70.18 vs -56.56±3.58 z 3.8
+  slow_AHP     *       -70 vs -58.04±4.58 z 2.6    -69.61 vs -60.51±4.67 z 1.9    -67.92 vs -59.99±3.92 z 2.0
+  slow_AHP_time    0.09984 vs 0.238±0.03 z 4.6    0.1143 vs 0.279±0.027 z 6.1    0.1445 vs 0.213±0.037 z 1.9
+  AP_halfwidth      0.5196 vs 1.31±0.17 z 4.6    0.5179 vs 1.38±0.28 z 3.1    0.5205 vs 1.86±0.41 z 3.3
+  (* gated; currents: 0.4791, 0.6143, 1.1671 nA)
+  ca_spike_peak  *   -0.9367 vs 6.73±2.54   z  3.0
+  ca_spike_width *     26.05 vs 37.43±1.27   z  9.0
+  bac_ap_count   *         2 vs 3±0   z  inf
+  bac_mean_isi   *      9.83 vs 9.9±0.85   z  0.1
+  bac_ahp_depth  *    -69.62 vs -65±4   z  1.2
+  ap_peak        *      44.4 vs 25±5   z  3.9
+  bac_ap_peak    *     41.24 vs 25±5   z  3.2
+  ap_halfwidth   *       0.7 vs 2±0.5   z  2.6
+  soma_ap_count  *         2 vs 1±0   z  inf
+  bap_620        *     64.62 vs 45±10   z  2.0
+  bap_800        *     83.81 vs 36±9.33   z  5.1
+  (BAP at the nearest compartment centres: 620 um -> comp 6 69.8 mV, 800 um -> comp 8 86.2 mV; EPSP into comp 6; AHP after the BAC burst -80.8 mV)
+  Worst gated z = inf (limit 3); FAIL: freq low (78%), fast_AHP low (78%), fast_AHP ref (100%), fast_AHP high (190%), ca_spike_peak, ca_spike_width, bac_ap_count, ap_peak, bac_ap_peak, soma_ap_count, bap_800
+--- dt 0.005: Hay values untuned (tuned={})
+  Reference current (>= 29 spikes in 2 s): 0.6143 nA (29 spikes)
+  feature                         low (78%)                 ref (100%)                high (190%)
+  freq         *         12 vs 9±0.88 z 3.4      14.5 vs 14.5±0.56 z 0.0        20 vs 22.5±2.22 z 1.1
+  AI               0.04278 vs 0.0036±0.0091 z 4.3   0.03639 vs 0.0023±0.0056 z 6.1    0.0264 vs 0.0046±0.0026 z 8.4
+  ISI_CV            0.2874 vs 0.1204±0.0321 z 5.2     0.301 vs 0.1083±0.0368 z 5.2    0.2873 vs 0.0954±0.014 z13.7
+  burst_ISI           8.67 vs 57.75±33.5 z 1.5      7.82 vs 6.625±8.65 z 0.1     6.595 vs 5.38±0.83 z 1.5
+  latency             8.35 vs 43.25±7.32 z 4.8     5.805 vs 19.13±7.31 z 1.8      2.395 vs 7.25±1 z 4.9
+  AP_peak      *     33.38 vs 26.23±4.97 z 1.4     33.14 vs 16.52±6.11 z 2.7      32.3 vs 16.44±6.93 z 2.3
+  fast_AHP     *    -71.58 vs -51.95±5.82 z 3.4    -71.31 vs -54.19±5.57 z 3.1    -70.18 vs -56.56±3.58 z 3.8
+  slow_AHP     *    -69.98 vs -58.04±4.58 z 2.6     -69.6 vs -60.51±4.67 z 1.9     -67.9 vs -59.99±3.92 z 2.0
+  slow_AHP_time    0.09999 vs 0.238±0.03 z 4.6    0.1145 vs 0.279±0.027 z 6.1    0.1447 vs 0.213±0.037 z 1.8
+  AP_halfwidth      0.5208 vs 1.31±0.17 z 4.6    0.5222 vs 1.38±0.28 z 3.1    0.5209 vs 1.86±0.41 z 3.3
+  (* gated; currents: 0.4791, 0.6143, 1.1671 nA)
+  ca_spike_peak  *   -0.9019 vs 6.73±2.54   z  3.0
+  ca_spike_width *     26.04 vs 37.43±1.27   z  9.0
+  bac_ap_count   *         2 vs 3±0   z  inf
+  bac_mean_isi   *     9.825 vs 9.9±0.85   z  0.1
+  bac_ahp_depth  *    -69.59 vs -65±4   z  1.1
+  ap_peak        *      44.4 vs 25±5   z  3.9
+  bac_ap_peak    *     41.24 vs 25±5   z  3.2
+  ap_halfwidth   *     0.695 vs 2±0.5   z  2.6
+  soma_ap_count  *         2 vs 1±0   z  inf
+  bap_620        *     64.76 vs 45±10   z  2.0
+  bap_800        *      83.9 vs 36±9.33   z  5.1
+  (BAP at the nearest compartment centres: 620 um -> comp 6 70.0 mV, 800 um -> comp 8 86.3 mV; EPSP into comp 6; AHP after the BAC burst -80.8 mV)
+  Worst gated z = inf (limit 3); FAIL: freq low (78%), fast_AHP low (78%), fast_AHP ref (100%), fast_AHP high (190%), ca_spike_peak, ca_spike_width, bac_ap_count, ap_peak, bac_ap_peak, soma_ap_count, bap_800

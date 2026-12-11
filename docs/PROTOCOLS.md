@@ -197,10 +197,37 @@ C=$(mktemp -d) NUMBA_CACHE_DIR=$C python3 -B neuron/tune.py --stage dual --dt 0.
 ```
 
 Outputs: `runs/hay_retune/`. Validation against Hay et al. 2011 (Table 1) is step 2 of the pipeline (A1).
+
+The paper's validation logs are in `results/neuron/retune/validation/`: the tuned neuron at the four time steps of
+section 2.3 (`validate_tuned_dt<dt>.log`; worst gated feature 2.63–2.65 SD from the mean, reference current
+0.3818 nA) and Hay's values without tuning at 0.01 and 0.005 ms (`untuned.log`; 11 gated features fail). To redo
+them (20 s to 2 min per run on one core; logs in `runs/validation/`):
+
+```bash
+mkdir -p runs/validation
+for dt in 0.0025 0.005 0.01 0.02; do
+C=$(mktemp -d) NUMBA_CACHE_DIR=$C PYTHONPATH=neuron python3 -B - $dt > runs/validation/validate_tuned_dt$dt.log <<'EOF'
+import sys, conductances as C, validate as V
+print('TUNED:', C.TUNED)
+res = V.run_all(float(sys.argv[1]))
+print('i_ref', res['i_ref'], 'fails', res['fails'])
+EOF
+done
+C=$(mktemp -d) NUMBA_CACHE_DIR=$C PYTHONPATH=neuron python3 -B - > runs/validation/untuned.log <<'EOF'
+import validate as V
+from cell import build_cell
+for dt in (0.01, 0.005):
+    res = V.evaluate(build_cell(tuned={}), dt)
+    print(f'--- dt {dt}: Hay values untuned (tuned={{}})')
+    V.report(res)
+EOF
+```
+
+Apart from the run-time line `(N s)`, the new logs equal the paper's.
 `neuron/check_gpu.py` compares the GPU solver with the CPU solver and with the CPU reference in
 `results/neuron/cpu_reference_20261006/` (writes `runs/gpu_check_<stamp>/`).
 
-### Neuron: time step, threshold and the 40-Hz current
+### Neuron: time step and threshold (figure S1(a)), and the 40-Hz current
 
 ```bash
 nohup bash experiments/methods_dt_threshold/chain.sh </dev/null >/dev/null 2>&1 &
@@ -227,14 +254,14 @@ Outputs: `runs/methods_rate40/`. Paper: `results/neuron/methods_rate40/`.
 | Check | Command (environment) | Paper |
 |---|---|---|
 | NEURON port vs ModelDB 141273 | `$NRN/bin/python -B network/validate_port.py OUTDIR [CELSIUS]` | `results/network/validation_30C/`, `validation_36C/` |
-| Replication of Vierling-Claassen et al. 2010 at 30 °C (figure S3) | `VC2010_CELSIUS=30 $NRN/bin/python -B network/batch.py OUT_SIMS [N_WORKERS]`, the same with `--seeds 2 3 4 5 6 --only fs_rs:fs fs_rs_lts:fs` into `OUT_SEEDS`, `VC2010_CELSIUS=30 $NRN/bin/python -B network/cellprops.py OUT_CELLS`, then `VC2010_CELSIUS=30 $NRN/bin/python -B network/vc2010_analysis.py OUT_SIMS OUT_CELLS OUTDIR OUT_SEEDS` | `results/network/figures_30C_20261013_233453/` |
+| Replication of Vierling-Claassen et al. 2010 at 30 °C (figure S2) | `VC2010_CELSIUS=30 $NRN/bin/python -B network/batch.py OUT_SIMS [N_WORKERS]`, the same with `--seeds 2 3 4 5 6 --only fs_rs:fs fs_rs_lts:fs` into `OUT_SEEDS`, `VC2010_CELSIUS=30 $NRN/bin/python -B network/cellprops.py OUT_CELLS`, then `VC2010_CELSIUS=30 $NRN/bin/python -B network/vc2010_analysis.py OUT_SIMS OUT_CELLS OUTDIR OUT_SEEDS` | `results/network/figures_30C_20261013_233453/` |
 | GPU port vs NEURON | `NRN_PYTHON=$NRN/bin/python $GPY -B network/gpu_validate.py OUTDIR` | `results/network/gpu_validation_20261015_235208/` |
 | GPU burn-in variant vs NEURON | `NRN_PYTHON=$NRN/bin/python $GPY -B network/gpu_burnin_validate.py OUTDIR` | |
 
 The network runs at 36 °C; `VC2010_CELSIUS=30` sets the temperature of the original model and of the paper's
 replication. `results/network/celsius_regression_20261018_162120/` holds 50-ms runs at both temperatures.
 
-### Network: time step (figure S2) and the RS current
+### Network: time step (figure S1(b)) and the RS current
 
 ```bash
 C=$(mktemp -d); export NUMBA_CACHE_DIR=$C NRN_PYTHON=$NRN/bin/python

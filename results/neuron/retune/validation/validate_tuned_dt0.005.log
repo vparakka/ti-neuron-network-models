@@ -1,0 +1,31 @@
+TUNED: {('soma', 'NaTa_t'): 0.3934955574170407, ('soma', 'Nap_Et2'): 0.8798967026836201, ('soma', 'K_Pst'): 0.5960587505419925, ('soma', 'K_Tst'): 0.986729989514196, ('soma', 'SKv3_1'): 0.5987013307505615, ('soma', 'Ca_HVA'): 0.9113626077939561, ('soma', 'Ca_LVAst'): 0.6534860317244614, ('soma', 'SK_E2'): 0.6214206812118445, ('soma', 'decay'): 0.8019593352609422, ('soma', 'gamma'): 0.998003992015968, ('apical', 'NaTa_t'): 0.4797745068207256, ('apical', 'SKv3_1'): 1.345228182006116, ('apical', 'Ca_HVA'): 3.032658369054974, ('apical', 'Ca_LVAst'): 3.2806469028138805, ('apical', 'SK_E2'): 1.128123593381378, ('apical', 'Im'): 0.44254950298433315, ('apical', 'decay'): 1.203583111742123, ('apical', 'gamma'): 1.7094833308699704}
+=== Hay et al. 2011 Table 1 validation (dt = 0.005 ms, pass = all gated features within 3 SD) ===
+  Reference current (>= 29 spikes in 2 s): 0.3818 nA (29 spikes)
+  feature                         low (78%)                 ref (100%)                high (190%)
+  freq         *         11 vs 9±0.88 z 2.3      14.5 vs 14.5±0.56 z 0.0        22 vs 22.5±2.22 z 0.2
+  AI               0.03207 vs 0.0036±0.0091 z 3.1   0.02581 vs 0.0023±0.0056 z 4.2   0.01795 vs 0.0046±0.0026 z 5.1
+  ISI_CV            0.2326 vs 0.1204±0.0321 z 3.5    0.2411 vs 0.1083±0.0368 z 3.6    0.2503 vs 0.0954±0.014 z11.1
+  burst_ISI          25.94 vs 57.75±33.5 z 1.0     17.79 vs 6.625±8.65 z 1.3      10.1 vs 5.38±0.83 z 5.7
+  latency            18.05 vs 43.25±7.32 z 3.4     12.04 vs 19.13±7.31 z 1.0       4.73 vs 7.25±1 z 2.5
+  AP_peak      *     19.99 vs 26.23±4.97 z 1.3     19.89 vs 16.52±6.11 z 0.6     19.17 vs 16.44±6.93 z 0.4
+  fast_AHP     *    -66.55 vs -51.95±5.82 z 2.5    -66.35 vs -54.19±5.57 z 2.2    -65.41 vs -56.56±3.58 z 2.5
+  slow_AHP     *    -66.59 vs -58.04±4.58 z 1.9    -66.36 vs -60.51±4.67 z 1.3    -65.37 vs -59.99±3.92 z 1.4
+  slow_AHP_time    0.06682 vs 0.238±0.03 z 5.7   0.08703 vs 0.279±0.027 z 7.1    0.1342 vs 0.213±0.037 z 2.1
+  AP_halfwidth      0.6457 vs 1.31±0.17 z 3.9    0.6517 vs 1.38±0.28 z 2.6    0.6599 vs 1.86±0.41 z 2.9
+  (* gated; currents: 0.2978, 0.3818, 0.7255 nA)
+  ca_spike_peak  *     12.91 vs 6.73±2.54   z  2.4
+  ca_spike_width *     38.11 vs 37.43±1.27   z  0.5
+  bac_ap_count   *         3 vs 3±0   z  0.0
+  bac_mean_isi   *     11.84 vs 9.9±0.85   z  2.3
+  bac_ahp_depth  *    -64.89 vs -65±4   z  0.0
+  ap_peak        *      38.2 vs 25±5   z  2.6
+  bac_ap_peak    *     27.56 vs 25±5   z  0.5
+  ap_halfwidth   *      0.76 vs 2±0.5   z  2.5
+  soma_ap_count  *         1 vs 1±0   z  0.0
+  bap_620        *      34.2 vs 45±10   z  1.1
+  bap_800        *      27.1 vs 36±9.33   z  1.0
+  (BAP at the nearest compartment centres: 620 um -> comp 6 39.4 mV, 800 um -> comp 8 26.2 mV; EPSP into comp 6; AHP after the BAC burst -82.1 mV)
+  Worst gated z = 2.64 (limit 3); PASS
+  (reported only) spike frequency at Hay's absolute step currents: 0.619 nA -> 20 Hz, 0.793 nA -> 23 Hz, 1.507 nA -> 28.5 Hz (Table 1: 9, 14.5, 22.5 Hz)
+  (67 s)
+i_ref 0.3818359375 fails []
