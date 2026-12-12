@@ -1,7 +1,7 @@
 # Temporal interference stimulation: neuron and network models
 
 Code and processed results for the paper *Temporal interference stimulation at human-realistic field strengths has
-negligible effects on a layer-5 pyramidal neuron model and no detectable effect on a cortical network model*
+weak effects on a layer-5 pyramidal neuron model and no detectable effect on a cortical network model*
 (authors and reference to be added on publication).
 
 The repository holds three models and the drivers, cluster packages and analyses that ran the paper's protocols
