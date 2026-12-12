@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code and processed outputs for: Temporal interference stimulation at human-realistic field strengths has weak effects on a layer-5 pyramidal neuron model and no detectable effect on a cortical network model"
+abstract: >-
+  Simulation, analysis and plotting code, with processed outputs, for a study of
+  temporal interference stimulation in a reduced layer-5b pyramidal neuron model,
+  with and without a myelinated axon arbor, and in a 48-cell cortical network
+  model with and without spike-timing-dependent plasticity.
+authors:
+  - family-names: Parakkattu
+    given-names: Vibin
+    affiliation: "Department of Psychological and Brain Sciences and Cognitive Science Program, Indiana University"
+    orcid: "https://orcid.org/0000-0002-7875-1803"
+  - family-names: Brown
+    given-names: Joshua W.
+    affiliation: "Department of Psychological and Brain Sciences, Indiana University"
+    orcid: "https://orcid.org/0009-0008-3226-6360"
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/vparakka/ti-neuron-network-models"
+keywords:
+  - temporal interference stimulation
+  - transcranial electrical stimulation
+  - layer 5 pyramidal neuron
+  - axon arbor
+  - cortical network
+  - spike-timing-dependent plasticity
