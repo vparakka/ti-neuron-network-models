@@ -58,6 +58,15 @@ the paper's A6 folder).
   folder and write under `runs/`. Cluster accounts and e-mail addresses in `config.sh` were replaced by settings to
   fill in.
 
+### Figure scripts (added 2026-12-11)
+
+`figures/` was added after the first release: 18 scripts from the authors' last revision folder of the journal-size
+figures, whose outputs are the figure files of the manuscript, with 8 input files and the 4 font files they use. The
+scripts got the same renames as the rest of the code (32 names, in 14 scripts) and 41 checked edits that point their
+inputs at `results/`, at `figures/data/` or at environment variables for the reader's own runs, and their outputs at
+`FIG_OUT`. The input files are copied from the paper's folders; in three JSON files the recorded paths were replaced
+by the placeholders above. `figures/README.md` and `figures/run_all.sh` were written for this repository.
+
 ## Checks
 
 On the authors' workstation (Python 3.12.12, NumPy 2.1.3, Numba 0.62.1, numba-cuda 0.30.4, NEURON 8.2.7; GeForce
@@ -76,6 +85,12 @@ RTX 2080 Ti), 2026-12-11:
   two scripts that stop with their usage message when called without arguments, and the A7 package's `gpu_arbor.py`.
   That module is imported by the package driver after the driver puts `model/` on the path, and it imports correctly
   then.
+- **Figure scripts** (2026-12-11). In a copy of the repository, with the run-folder variables of
+  [figures/README.md](../figures/README.md) set to the paper's run folders, `figures/run_all.sh` redrew all 15 figure
+  files: every PNG preview was byte-identical to the manuscript's, and every PDF and EPS file was identical apart from
+  its creation date. `fig4_rerun_traces.py` repeated the five A5 runs of figure 4: its 85 arrays were identical to
+  those behind the manuscript's figure. `extract_vc2010_cells.py` gave identical cell points (15 arrays), and
+  `make_fonts.py` rebuilt the four font files, identical apart from the modification date in their `head` table.
 - **Not repeated.** The protocols themselves were not rerun from this repository: they took days of GPU time on the
   workstation and the clusters. `results/` holds the paper's own outputs.
 

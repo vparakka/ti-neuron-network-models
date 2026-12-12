@@ -15,6 +15,7 @@ The repository holds three models and the drivers, cluster packages and analyses
 | [`experiments/`](experiments) | drivers of the protocols run on a workstation (A1–A3, A5, A6) and of the time-step and 40-Hz scans of the Methods |
 | [`hpc/`](hpc) | the Slurm packages of the long runs (A3 5 and 30 min, A4, A7, B1, B2, B3/B4), assembled by `hpc/make_package.py` |
 | [`analysis/`](analysis) | the analyses of the cluster runs and the scripts that compute the numbers quoted in the paper |
+| [`figures/`](figures) | the scripts that draw the paper's figure files (journal size, PDF and EPS) from `results/` and, for four figures, from the reader's own runs ([figures/README.md](figures/README.md)) |
 | [`results/`](results) | the paper's processed outputs (tables, summaries, JSON, reference states; no figures), for comparison with a rerun |
 | [`third_party/`](third_party) | download scripts, with checksums, for the third-party models ([THIRD_PARTY.md](THIRD_PARTY.md)); the downloads are not part of the repository |
 | [`environment/`](environment) | the pinned Python environments |
@@ -58,7 +59,8 @@ The neuron model (`neuron/`) needs no setup.
 [docs/PROTOCOLS.md](docs/PROTOCOLS.md) gives the commands for every protocol and for the checks of the Methods, and
 says where each writes its outputs (new time-stamped folders under `runs/`, which is not tracked) and which folder of
 `results/` holds the paper's outputs. [docs/PAPER_MAP.md](docs/PAPER_MAP.md) goes the other way, from each figure and
-table of the paper to the commands. The long protocols are cluster jobs: A7 took 28.7 H100 GPU-hours and B1 60.2
+table of the paper to the commands, and the scripts in `figures/` redraw the figure files
+([figures/README.md](figures/README.md)). The long protocols are cluster jobs: A7 took 28.7 H100 GPU-hours and B1 60.2
 H100 GPU-hours (paper, Table 2).
 
 Noise comes from seeded generators, so every protocol is repeatable. On the authors' workstation the solvers in this

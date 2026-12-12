@@ -1,0 +1,36 @@
+{
+ "n_sections": 1385,
+ "labels": {
+  "myelin": 670,
+  "node": 670,
+  "unmyelinated": 45
+ },
+ "n_main": 31,
+ "n_terminals": 103,
+ "ais_end_xy": [
+  -60.0,
+  0.0
+ ],
+ "arbor_x_range": [
+  -913.1079711914062,
+  477.7314147949219
+ ],
+ "arbor_y_range": [
+  -845.4548950195312,
+  549.7769165039062
+ ],
+ "arbor_z_range": [
+  -248.05743408203125,
+  912.1572875976562
+ ],
+ "cut_end_section": "arb_1017",
+ "cut_end_xyz": [
+  -707.0366821289062,
+  99.65532684326172,
+  27.07405662536621
+ ],
+ "lowest_section": "arb_856",
+ "added_below_ais_end_um": 853.1079711914062,
+ "total_length_um": 23309.903649801934,
+ "main_axon_path_um": 674.7447775428903
+}

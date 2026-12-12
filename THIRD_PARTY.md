@@ -15,6 +15,12 @@ redistribute the files.
 The neuron model in `neuron/` is a reduced, retuned version of the model of Hay et al. 2011, written in Python for
 this work; it needs no third-party files.
 
+**Included in this repository.** `figures/fonts/` holds four files of GNU FreeFont (FreeSans regular, bold, oblique
+and bold oblique; font version 0412.4271, from the Debian package fonts-freefont-ttf 20211204+svn4273-2) with only
+their DSIG table removed by `figures/make_fonts.py`. GNU FreeFont is free software under the GNU General Public
+License, version 3 or later, with the font exception (the licence text is in each font's name table); the figures
+embed it.
+
 ## References
 
 - Vierling-Claassen D, Cardin J A, Moore C I and Jones S R 2010 Computational modeling of distinct neocortical
